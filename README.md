@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a CSE Diploma Student👩‍🎓👩‍💻<br><br>Currently learning Web Development. 💻 Interested <br>in Software Development and UI/UX design.<br><br>✨Learning, Building and Growing everyday! <br><br>
+I'm a CSE Diploma Student👩‍💻<br><br>Currently learning Web Development. 💻 Interested <br>in Software Development and UI/UX design.<br><br>✨Learning, Building and Growing everyday! <br><br>
 
 
 ## 🌐 Socials:
